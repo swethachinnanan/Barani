@@ -1,0 +1,1277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Aara Photography | Luxury Wedding Photography</title>
+
+    <meta
+      name="description"
+      content="Aara Photography captures beautiful weddings, engagements, pre-wedding and timeless memories."
+    />
+    <meta name="theme-color" content="#111111" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --black: #111111;
+        --dark: #191919;
+        --gold: #c6a66b;
+        --light-gold: #e5d0a2;
+        --white: #ffffff;
+        --muted: #aaaaaa;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 85px;
+      }
+
+      body {
+        background: var(--black);
+        color: var(--white);
+        font-family: "Montserrat", sans-serif;
+        overflow-x: hidden;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+      }
+
+      /* HEADER */
+
+      header {
+        width: 100%;
+        min-height: 85px;
+        padding: 15px 8%;
+        background: rgba(17, 17, 17, 0.97);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid #302a20;
+      }
+
+      .logo {
+        color: var(--gold);
+        font-family: "Cormorant Garamond", serif;
+        font-size: 35px;
+        font-weight: 600;
+        letter-spacing: 3px;
+        line-height: 1;
+      }
+
+      .logo span {
+        display: block;
+        color: white;
+        font-family: "Montserrat", sans-serif;
+        font-size: 9px;
+        letter-spacing: 5px;
+        text-align: center;
+        margin-top: 8px;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+
+      nav a {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: var(--gold);
+      }
+
+      .menu-toggle {
+        display: none;
+        background: none;
+        color: var(--gold);
+        border: 1px solid var(--gold);
+        padding: 8px 12px;
+        font-size: 22px;
+        cursor: pointer;
+      }
+
+      /* HERO */
+
+      .hero {
+        min-height: 88vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)),
+          url("https://images.unsplash.com/photo-1519741497674-611481863552?w=2000")
+            center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 50px 20px;
+      }
+
+      .hero-content {
+        max-width: 850px;
+      }
+
+      .small-title {
+        color: var(--light-gold);
+        letter-spacing: 5px;
+        font-size: 11px;
+        margin-bottom: 25px;
+      }
+
+      .hero h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(55px, 9vw, 100px);
+        font-weight: 400;
+        line-height: 0.95;
+        margin-bottom: 25px;
+      }
+
+      .hero p {
+        color: #eeeeee;
+        letter-spacing: 3px;
+        font-size: 12px;
+        line-height: 2;
+        margin-bottom: 35px;
+      }
+
+      .btn {
+        display: inline-block;
+        background: var(--gold);
+        color: #111;
+        padding: 16px 35px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        transition: 0.3s;
+        border: 1px solid var(--gold);
+      }
+
+      .btn:hover {
+        background: transparent;
+        color: var(--gold);
+      }
+
+      /* GENERAL SECTION */
+
+      section:not(.hero) {
+        scroll-margin-top: 85px;
+      }
+
+      .section {
+        padding: 90px 8%;
+      }
+
+      .section-heading {
+        text-align: center;
+        margin-bottom: 45px;
+      }
+
+      .section-heading span {
+        color: var(--gold);
+        font-size: 10px;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+      }
+
+      .section-heading h2 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(38px, 5vw, 55px);
+        font-weight: 500;
+        margin: 12px 0;
+      }
+
+      .section-heading p {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.8;
+      }
+
+      .gold-line {
+        width: 55px;
+        height: 2px;
+        background: var(--gold);
+        margin: 18px auto;
+      }
+
+      /* ABOUT */
+
+      .about {
+        background: #151515;
+        text-align: center;
+      }
+
+      .about-text {
+        max-width: 750px;
+        margin: auto;
+        color: #cccccc;
+        font-size: 14px;
+        line-height: 2.1;
+      }
+
+      /* GALLERY */
+
+      .gallery {
+        background: var(--black);
+      }
+
+      .filters {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 35px;
+      }
+
+      .filter-btn {
+        padding: 10px 20px;
+        border: 1px solid #555;
+        color: white;
+        background: transparent;
+        cursor: pointer;
+        font-size: 11px;
+        letter-spacing: 1px;
+        transition: 0.3s;
+      }
+
+      .filter-btn.active,
+      .filter-btn:hover {
+        background: var(--gold);
+        color: #111;
+        border-color: var(--gold);
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+
+      .gallery-item {
+        position: relative;
+        overflow: hidden;
+        height: 360px;
+        cursor: pointer;
+        background: #222;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.5s;
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.08);
+      }
+
+      .gallery-item.hidden {
+        display: none;
+      }
+
+      .gallery-caption {
+        position: absolute;
+        inset: auto 0 0;
+        padding: 30px 15px 18px;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+        font-family: "Cormorant Garamond", serif;
+        font-size: 25px;
+      }
+
+      /* PACKAGES */
+
+      .packages {
+        background: #191919;
+      }
+
+      .package-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        max-width: 1100px;
+        margin: auto;
+      }
+
+      .package-card {
+        border: 1px solid #554a37;
+        padding: 40px 25px;
+        text-align: center;
+        transition: 0.3s;
+        background: #151515;
+      }
+
+      .package-card:hover {
+        border-color: var(--gold);
+        transform: translateY(-8px);
+      }
+
+      .package-card.featured {
+        border-color: var(--gold);
+        background: #211d16;
+      }
+
+      .package-card h3 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 32px;
+        color: var(--light-gold);
+        margin-bottom: 15px;
+      }
+
+      .package-price {
+        color: var(--gold);
+        font-size: 26px;
+        margin: 20px 0;
+        font-family: "Cormorant Garamond", serif;
+      }
+
+      .package-card ul {
+        list-style: none;
+        color: #ccc;
+        line-height: 2.6;
+        font-size: 12px;
+        margin-bottom: 25px;
+      }
+
+      /* SERVICES */
+
+      .services {
+        background: var(--black);
+      }
+
+      .service-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      .service-card {
+        text-align: center;
+        border: 1px solid #39332a;
+        padding: 35px 20px;
+        transition: 0.3s;
+      }
+
+      .service-card:hover {
+        border-color: var(--gold);
+        background: #1b1b1b;
+      }
+
+      .service-card .symbol {
+        color: var(--gold);
+        font-size: 35px;
+        margin-bottom: 20px;
+      }
+
+      .service-card h3 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 27px;
+        margin-bottom: 12px;
+      }
+
+      .service-card p {
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.8;
+      }
+
+      /* REVIEWS */
+
+      .reviews {
+        background: #191919;
+      }
+
+      .review-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      .review-card {
+        padding: 30px;
+        background: #222;
+        border: 1px solid #38322a;
+      }
+
+      .stars {
+        color: var(--gold);
+        letter-spacing: 4px;
+        margin-bottom: 15px;
+      }
+
+      .review-card p {
+        color: #ccc;
+        line-height: 1.9;
+        font-size: 13px;
+        margin-bottom: 20px;
+      }
+
+      .review-card h3 {
+        font-family: "Cormorant Garamond", serif;
+        color: var(--light-gold);
+        font-size: 22px;
+      }
+
+      /* BOOKING */
+
+      .booking {
+        background: #111;
+      }
+
+      .booking-form {
+        max-width: 600px;
+        margin: auto;
+        display: grid;
+        gap: 15px;
+      }
+
+      .booking-form input,
+      .booking-form select,
+      .booking-form textarea {
+        width: 100%;
+        padding: 16px;
+        background: #202020;
+        border: 1px solid #494949;
+        color: white;
+        outline: none;
+      }
+
+      .booking-form input:focus,
+      .booking-form select:focus,
+      .booking-form textarea:focus {
+        border-color: var(--gold);
+      }
+
+      .booking-form textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      .booking-form button {
+        padding: 17px;
+        background: var(--gold);
+        color: #111;
+        border: none;
+        font-weight: 600;
+        letter-spacing: 2px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .booking-form button:hover {
+        background: white;
+      }
+
+      /* CONTACT */
+
+      .contact {
+        background: #191919;
+        text-align: center;
+      }
+
+      .contact-details {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 35px;
+        color: #ddd;
+        font-size: 13px;
+      }
+
+      .contact-details a:hover {
+        color: var(--gold);
+      }
+
+      .map-container {
+        max-width: 1000px;
+        margin: auto;
+        height: 350px;
+        border: 1px solid var(--gold);
+      }
+
+      .map-container iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      /* FOOTER */
+
+      footer {
+        text-align: center;
+        padding: 35px 20px;
+        background: #0b0b0b;
+        border-top: 1px solid #383022;
+      }
+
+      .footer-logo {
+        color: var(--gold);
+        font-family: "Cormorant Garamond", serif;
+        font-size: 32px;
+        letter-spacing: 3px;
+      }
+
+      footer p {
+        color: #888;
+        font-size: 11px;
+        margin-top: 12px;
+        line-height: 2;
+      }
+
+      .social-links {
+        margin-top: 18px;
+      }
+
+      .social-links a {
+        color: var(--gold);
+        margin: 0 12px;
+        font-size: 12px;
+      }
+
+      /* WHATSAPP FLOAT */
+
+      .whatsapp-float {
+        position: fixed;
+        right: 22px;
+        bottom: 22px;
+        width: 55px;
+        height: 55px;
+        background: #25d366;
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 27px;
+        z-index: 1500;
+        box-shadow: 0 4px 15px #0008;
+      }
+
+      /* LIGHTBOX */
+
+      .lightbox {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.96);
+        z-index: 3000;
+        align-items: center;
+        justify-content: center;
+        padding: 30px;
+      }
+
+      .lightbox.show {
+        display: flex;
+      }
+
+      .lightbox img {
+        max-width: 90%;
+        max-height: 85vh;
+        object-fit: contain;
+      }
+
+      .lightbox-close {
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        font-size: 40px;
+        color: white;
+        background: transparent;
+        border: 0;
+        cursor: pointer;
+      }
+
+      /* MOBILE RESPONSIVE */
+
+      @media (max-width: 900px) {
+        header {
+          padding: 15px 5%;
+        }
+
+        nav {
+          gap: 15px;
+        }
+
+        .section {
+          padding: 70px 5%;
+        }
+
+        .gallery-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .package-grid,
+        .review-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 700px) {
+        header {
+          min-height: 75px;
+        }
+
+        .menu-toggle {
+          display: block;
+        }
+
+        nav {
+          display: none;
+          position: absolute;
+          top: 75px;
+          left: 0;
+          width: 100%;
+          padding: 25px;
+          background: #151515;
+          flex-direction: column;
+          align-items: center;
+          border-top: 1px solid #383022;
+        }
+
+        nav.open {
+          display: flex;
+        }
+
+        .hero {
+          min-height: 75vh;
+        }
+
+        .hero h1 {
+          font-size: 58px;
+        }
+
+        .hero p {
+          font-size: 10px;
+          letter-spacing: 2px;
+        }
+
+        .gallery-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 10px;
+        }
+
+        .gallery-item {
+          height: 230px;
+        }
+
+        .gallery-caption {
+          font-size: 19px;
+        }
+
+        .package-grid,
+        .service-grid,
+        .review-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-details {
+          flex-direction: column;
+          gap: 18px;
+        }
+
+        .map-container {
+          height: 280px;
+        }
+      }
+
+      @media (max-width: 380px) {
+        .gallery-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .gallery-item {
+          height: 300px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <a href="#home" class="logo">
+        Aara
+        <span>PHOTOGRAPHY</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="small-title">WELCOME TO AARA PHOTOGRAPHY</div>
+
+        <h1>Every Picture<br />Tells a Story</h1>
+
+        <p>CAPTURING MOMENTS • CREATING MEMORIES</p>
+
+        <a href="#booking" class="btn">BOOK YOUR SHOOT</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <span>OUR STORY</span>
+        <h2>Aara Photography</h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <p class="about-text">
+        We believe every photograph tells a beautiful story. At Aara
+        Photography, we capture the emotions, happiness and unforgettable
+        moments of your special day. From wedding celebrations to intimate
+        portraits, we turn your precious moments into timeless memories.
+      </p>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="section-heading">
+        <span>OUR PORTFOLIO</span>
+        <h2>Beautiful Memories</h2>
+        <div class="gold-line"></div>
+        <p>Explore our collection of special moments.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="wedding">WEDDING</button>
+        <button class="filter-btn" data-filter="couple">COUPLE</button>
+        <button class="filter-btn" data-filter="portrait">PORTRAIT</button>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Replace photo IDs with your Google Drive IDs -->
+
+        <div class="gallery-item" data-category="wedding">
+          <img
+            src="https://drive.google.com/thumbnail?id=1NV212VcbPDhLElM9MTG31uwoOkfGBl7Q&sz=w1000"
+            alt="Wedding Photography"
+            loading="lazy"
+          />
+          <div class="gallery-caption">Wedding Moments</div>
+        </div>
+
+        <div class="gallery-item" data-category="couple">
+          <img
+            src="https://drive.google.com/file/d/1eel76dZWcf4k_0EQjozOfMWUoNFGbEwc/view?usp=sharing"
+            alt="Couple Photography"
+            loading="lazy"
+          />
+          <div class="gallery-caption">Love Stories</div>
+        </div>
+
+        <div class="gallery-item" data-category="portrait">
+          <img
+            src="https://drive.google.com/thumbnail?id=YOUR_THIRD_PHOTO_ID&sz=w1000"
+            alt="Portrait Photography"
+            loading="lazy"
+          />
+          <div class="gallery-caption">Portraits</div>
+        </div>
+
+        <div class="gallery-item" data-category="wedding">
+          <img
+            src="https://drive.google.com/thumbnail?id=YOUR_FOURTH_PHOTO_ID&sz=w1000"
+            alt="Wedding Ceremony"
+            loading="lazy"
+          />
+          <div class="gallery-caption">Wedding Day</div>
+        </div>
+
+        <div class="gallery-item" data-category="couple">
+          <img
+            src="https://drive.google.com/thumbnail?id=YOUR_FIFTH_PHOTO_ID&sz=w1000"
+            alt="Couple Portrait"
+            loading="lazy"
+          />
+          <div class="gallery-caption">Together Forever</div>
+        </div>
+
+        <div class="gallery-item" data-category="portrait">
+          <img
+            src="https://drive.google.com/thumbnail?id=YOUR_SIXTH_PHOTO_ID&sz=w1000"
+            alt="Portrait Session"
+            loading="lazy"
+          />
+          <div class="gallery-caption">Timeless Beauty</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="section packages" id="packages">
+      <div class="section-heading">
+        <span>INVEST IN MEMORIES</span>
+        <h2>Photography Packages</h2>
+        <div class="gold-line"></div>
+        <p>Choose the perfect package for your special occasion.</p>
+      </div>
+
+      <div class="package-grid">
+        <div class="package-card">
+          <h3>Basic</h3>
+          <p class="package-price">Contact Us</p>
+          <ul>
+            <li>Event Photography</li>
+            <li>Professional Editing</li>
+            <li>Digital Photos</li>
+            <li>Online Gallery</li>
+          </ul>
+          <a href="#booking" class="btn">ENQUIRE NOW</a>
+        </div>
+
+        <div class="package-card featured">
+          <h3>Premium</h3>
+          <p class="package-price">Contact Us</p>
+          <ul>
+            <li>Wedding Photography</li>
+            <li>Traditional Coverage</li>
+            <li>Candid Photography</li>
+            <li>Edited Digital Photos</li>
+            <li>Premium Album</li>
+          </ul>
+          <a href="#booking" class="btn">ENQUIRE NOW</a>
+        </div>
+
+        <div class="package-card">
+          <h3>Luxury</h3>
+          <p class="package-price">Contact Us</p>
+          <ul>
+            <li>Complete Wedding Coverage</li>
+            <li>Candid & Traditional</li>
+            <li>Cinematic Video</li>
+            <li>Premium Wedding Album</li>
+            <li>Special Photo Sessions</li>
+          </ul>
+          <a href="#booking" class="btn">ENQUIRE NOW</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="section-heading">
+        <span>WHAT WE DO</span>
+        <h2>Our Services</h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="symbol">♡</div>
+          <h3>Wedding Photography</h3>
+          <p>Beautifully capturing every emotion of your wedding day.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="symbol">✦</div>
+          <h3>Pre-Wedding</h3>
+          <p>Creative and romantic photoshoots for your love story.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="symbol">♧</div>
+          <h3>Portrait Photography</h3>
+          <p>Elegant portraits that highlight your personality.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="symbol">♥</div>
+          <h3>Couple Photography</h3>
+          <p>Memorable photographs celebrating your togetherness.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="symbol">✧</div>
+          <h3>Birthday Photography</h3>
+          <p>Preserving every joyful moment of your celebrations.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="symbol">❀</div>
+          <h3>Baby Photography</h3>
+          <p>Capturing the precious early memories of your little one.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="reviews">
+      <div class="section-heading">
+        <span>CLIENT EXPERIENCES</span>
+        <h2>What Our Clients Say</h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <div class="review-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            "Amazing photography and wonderful experience. Every special moment
+            was captured beautifully."
+          </p>
+          <h3>Happy Client</h3>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            "Beautiful pictures, excellent editing and professional service. We
+            loved our wedding photos."
+          </p>
+          <h3>Happy Couple</h3>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            "Wonderful memories captured perfectly. Thank you for making our day
+            so special."
+          </p>
+          <h3>Happy Family</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking" id="booking">
+      <div class="section-heading">
+        <span>LET'S CREATE MEMORIES</span>
+        <h2>Book Your Shoot</h2>
+        <div class="gold-line"></div>
+        <p>Tell us about your special occasion.</p>
+      </div>
+
+      <form class="booking-form" id="bookingForm">
+        <input
+          type="text"
+          id="customerName"
+          placeholder="Your Full Name"
+          required
+        />
+
+        <input
+          type="tel"
+          id="customerPhone"
+          placeholder="Your Phone Number"
+          pattern="[0-9+\s-]{10,15}"
+          title="Enter a valid phone number"
+          required
+        />
+
+        <select id="shootType" required>
+          <option value="">Select Photography Type</option>
+          <option>Wedding Photography</option>
+          <option>Pre-Wedding Photography</option>
+          <option>Couple Photography</option>
+          <option>Portrait Photography</option>
+          <option>Birthday Photography</option>
+          <option>Baby Photography</option>
+        </select>
+
+        <input type="date" id="shootDate" required />
+
+        <select id="packageType" required>
+          <option value="">Select Package</option>
+          <option>Basic</option>
+          <option>Premium</option>
+          <option>Luxury</option>
+          <option>Custom Package</option>
+        </select>
+
+        <textarea
+          id="message"
+          placeholder="Tell us more about your event..."
+        ></textarea>
+
+        <button type="submit">BOOK VIA WHATSAPP</button>
+      </form>
+    </section>
+
+    <!-- CONTACT & MAP -->
+    <section class="section contact" id="contact">
+      <div class="section-heading">
+        <span>GET IN TOUCH</span>
+        <h2>Contact Aara Photography</h2>
+        <div class="gold-line"></div>
+        <p>We would love to capture your beautiful moments.</p>
+      </div>
+
+      <div class="contact-details">
+        <a href="tel:+917708339231">☎ +91 77083 39231</a>
+
+        <a href="https://wa.me/917708339231" target="_blank" rel="noopener">
+          WhatsApp Us
+        </a>
+
+        <a
+          href="https://www.instagram.com/aara_photography__events/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          📸 Follow Us on Instagram
+        </a>
+      </div>
+
+      <div class="map-container">
+        <!-- Replace the map query with your studio address -->
+        <iframe
+          src="https://www.google.com/maps?q=Chennai,Tamil%20Nadu,India&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Aara Photography Location"
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-logo">Aara Photography</div>
+
+      <div class="social-links">
+        <a
+          href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/"
+          target="_blank"
+          rel="noopener"
+          >INSTAGRAM</a
+        >
+
+        <a href="https://wa.me/917708339231" target="_blank" rel="noopener"
+          >WHATSAPP</a
+        >
+      </div>
+
+      <p>© <span id="year"></span> Aara Photography. All Rights Reserved.</p>
+      <p>Capturing Moments • Creating Memories</p>
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/917708339231"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat with us on WhatsApp"
+    >
+      ☎
+    </a>
+
+    <!-- LIGHTBOX -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Gallery image preview"
+    >
+      <button
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close image"
+      >
+        &times;
+      </button>
+
+      <img id="lightboxImage" src="" alt="Gallery preview" />
+    </div>
+
+    <script>
+      // WHATSAPP NUMBER
+      const whatsappNumber = "917708339231";
+
+      // MOBILE MENU
+      const menuToggle = document.getElementById("menuToggle");
+      const navigation = document.getElementById("navigation");
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = navigation.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.textContent = isOpen ? "×" : "☰";
+      });
+
+      // CLOSE MOBILE MENU AFTER CLICK
+      navigation.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navigation.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.textContent = "☰";
+        });
+      });
+
+      // GALLERY FILTER
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const galleryItems = document.querySelectorAll(".gallery-item");
+
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          filterButtons.forEach((btn) => btn.classList.remove("active"));
+
+          button.classList.add("active");
+
+          const filter = button.dataset.filter;
+
+          galleryItems.forEach((item) => {
+            const category = item.dataset.category;
+
+            item.classList.toggle(
+              "hidden",
+              filter !== "all" && category !== filter,
+            );
+          });
+        });
+      });
+
+      // LIGHTBOX
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImage = document.getElementById("lightboxImage");
+      const lightboxClose = document.getElementById("lightboxClose");
+
+      galleryItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          const image = item.querySelector("img");
+
+          if (!image.complete || !image.naturalWidth) {
+            alert(
+              "This photo could not be loaded. Please check the Google Drive photo ID.",
+            );
+            return;
+          }
+
+          lightboxImage.src = image.src;
+          lightboxImage.alt = image.alt;
+          lightbox.classList.add("show");
+          document.body.style.overflow = "hidden";
+          lightboxClose.focus();
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove("show");
+        lightboxImage.src = "";
+        document.body.style.overflow = "";
+      }
+
+      lightboxClose.addEventListener("click", closeLightbox);
+
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && lightbox.classList.contains("show")) {
+          closeLightbox();
+        }
+      });
+
+      // BOOKING DATE - PREVENT PAST DATES
+      const shootDate = document.getElementById("shootDate");
+
+      const today = new Date();
+      const localToday = new Date(
+        today.getTime() - today.getTimezoneOffset() * 60000,
+      )
+        .toISOString()
+        .split("T")[0];
+
+      shootDate.min = localToday;
+
+      // WHATSAPP BOOKING
+      document
+        .getElementById("bookingForm")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          if (!this.reportValidity()) return;
+
+          const name = document.getElementById("customerName").value.trim();
+          const phone = document.getElementById("customerPhone").value.trim();
+          const shoot = document.getElementById("shootType").value;
+          const date = document.getElementById("shootDate").value;
+          const packageName = document.getElementById("packageType").value;
+          const message = document.getElementById("message").value.trim();
+
+          const whatsappMessage = `Hello Aara Photography!
+
+Name: ${name}
+Phone: ${phone}
+Photography: ${shoot}
+Shoot Date: ${date}
+Package: ${packageName}
+Message: ${message}
+
+I would like to book a photoshoot. Please share the details.
+
+Thank you!`;
+
+          const whatsappURL =
+            "https://wa.me/" +
+            whatsappNumber +
+            "?text=" +
+            encodeURIComponent(whatsappMessage);
+
+          window.open(whatsappURL, "_blank", "noopener");
+        });
+
+      // DYNAMIC COPYRIGHT YEAR
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
